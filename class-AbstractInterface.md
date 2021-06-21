@@ -1,2 +1,10 @@
-AbstractInterface를 상속받아 새 DB Model의 Interface를 만들 수 있습니다.
+AbstractInterface를 상속받아 새 DB Model의 Interface를 만들 수 있습니다. 아래는 Method 입니다.
 * [\_\_init\_\_(self, cur)](https://github.com/mansukim1125/JudgeInterface/wiki/__init__(self,-cur))
+* [perform_create(self, **data)](https://github.com/mansukim1125/JudgeInterface/wiki/perform_create(self,-**data))
+* [perform_retrieve(self, id, fields)](https://github.com/mansukim1125/JudgeInterface/wiki/perform_retrieve(self,-id,-fields))
+* [perform_update(self, id, **data)](https://github.com/mansukim1125/JudgeInterface/wiki/perform_update(self,-id,-**data))
+* [perform_delete(self, id)](https://github.com/mansukim1125/JudgeInterface/wiki/perform_delete(self,-id))
+* [create(self, **data)](https://github.com/mansukim1125/JudgeInterface/wiki/create(self,-**data))
+* [retrieve(self, id, fields)](https://github.com/mansukim1125/JudgeInterface/wiki/retrieve(self,-id,-fields))
+* [update(self, id, **data)](https://github.com/mansukim1125/JudgeInterface/wiki/update(self,-id,-**data))
+* [delete(self, id)](https://github.com/mansukim1125/JudgeInterface/wiki/delete(self,-id))

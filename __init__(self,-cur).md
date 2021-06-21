@@ -2,6 +2,7 @@
 ```python
 __init__(self, cur)
 ```
+## 설명
 `cur`은 DB Connector의 cursor입니다. 또한 해당 함수를 오버라이드하여 다음의 Instance Variable을 정의할 수 있습니다.
 
 1. self.**create_fields**  
